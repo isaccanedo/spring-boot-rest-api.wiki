@@ -1,6 +1,4 @@
-#-------------------------------------------------------
-# - CONFIGURAÇÃO DO DATA SOURCE H2
-#-------------------------------------------------------
+# CONFIGURAÇÃO DO DATA SOURCE H2
 
 spring.datasource.driverClassName = org.h2.Driver
 spring.datasource.url = jdbc:h2:mem:bancoMemoria
